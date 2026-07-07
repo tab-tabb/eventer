@@ -1,0 +1,50 @@
+# Node modules
+**/node_modules
+
+# Build output
+**/dist
+**/.turbo
+**/.next
+**/out
+**/build
+
+# Vite cache
+node_modules/.vite
+
+# Environment files
+**/.env
+**/.env.*
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Misc
+coverage/
+*.log
+
+# Production
+.env.local
+.env.production
+
+# Server logs
+server/*.log
+server/logs/
+
+# Client logs
+client/*.log
+client/logs/
