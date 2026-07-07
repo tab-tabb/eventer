@@ -1,4 +1,4 @@
-# Eventora
+# Eventer
 
 A full-stack event booking application with a React + Vite frontend and an Express + MongoDB backend.
 
